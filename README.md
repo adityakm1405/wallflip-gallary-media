@@ -1,2 +1,2 @@
 # wallflip-gallary-media
-Media files used in wallflip-gallary readme.md
+Media files used in wallflip-gallary README.md
